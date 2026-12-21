@@ -1,0 +1,6 @@
+- insert:
+    - id: model-council-fork
+      name: 'dsh-multi-model-council-fork'
+      config:
+        maxMembers: 3
+        maxTokens: 800

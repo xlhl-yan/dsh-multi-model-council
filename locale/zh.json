@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "多模型协同",
+    "description": "在同一个会话里把议题交给多个模型协同处理，并把结果折回对话。会话顶部的「多模型」标签页里可以按会话单独开关多模型、增删参与模型、切换协同模式，所有设置只对当前会话生效。\n\n五种协同模式：`parallel` 并行征询（默认，成本最低）；`vote` 首行结论投票并给出过半共识；`debate` 两轮——先独立作答，再互相挑错交最终结论；`pipeline` 串行接力，草稿→改进→定稿；`router` 按正则规则只走一个模型。\n\n入口：会话顶部的「多模型」标签页（一个开关：开则每轮自动协同并可使用 council 工具，关则完全不参与）；`/council` 命令（/council on|off、/council add agent:glm-5.4、/council mode debate、/council models 等，均作用于当前会话）。未配置的会话默认关闭。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

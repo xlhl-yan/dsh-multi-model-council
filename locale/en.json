@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Multi-model collaboration",
+    "description": "Hands one question to several models inside a single Session and folds the result back into the conversation. A per-session \"Multi-model\" tab next to the conversation views holds one switch and all settings for the current Session only.\n\nFive modes: `parallel` asks every member independently (default, cheapest); `vote` tallies the first-line answer and reports a majority; `debate` runs two rounds — independent answers, then mutual criticism with final conclusions; `pipeline` relays a draft through improvement to a final version; `router` sends the question to one model by regex rule.\n\nOne switch per Session: on means every turn runs a collaboration before the first step and the `council` tool is available; off (the default for unconfigured Sessions) means no automatic collaboration, no system-prompt note and no `council` tool. Settings live in $DSH_HOME/data/dsh-multi-model-council-fork/sessions.json. The /council command (on|off, add, remove, mode, models, ...) edits the current Session only.",
+    "detail": "docs/DETAIL.md"
+  }
+}

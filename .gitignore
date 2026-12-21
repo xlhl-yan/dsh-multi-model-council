@@ -1,24 +1,6 @@
-# 本仓库只放成品，不放源码。
-# 源码在作者本地维护，插件包内已包含运行所需全部文件。
-
-*.js
-*.mjs
-package.json
-pnpm-lock.yaml
-cordis.patch.yml
-!docs/banner.svg
-
-market/
-locale/
-AUDIT.md
-PUBLISH.md
-INSTALL.md
-docs/DETAIL.md
-docs/DETAIL.zh.md
-
 # 依赖与产物
-dist/
 node_modules/
+dist/
 .pnpm-store/
 *.tgz
 
@@ -35,3 +17,6 @@ Thumbs.db
 *.bak.*
 tmp/
 temp/
+
+# 本地记忆库（meow-memory），误删无法恢复，不要提交
+.dsh-meow/

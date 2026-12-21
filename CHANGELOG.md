@@ -7,6 +7,26 @@
 
 ---
 
+## [1.5.1-fork.1] — 2026-12-21
+
+基于上游 1.5.1 的按会话开关 fork（包名 `dsh-multi-model-council-fork`）。
+
+### 新增
+
+- **会话级多模型开关**：每个会话单独开启或关闭；未配置的会话默认关闭，不自动协同、不注入 system prompt 说明、`council` 工具不可用。
+- **会话顶部「多模型」标签页**（`conversation.view`，排在「对话 / 轨迹 / 上下文 / 编队」之后）：配置当前会话的模式、成员与全部高级设置；移除左侧栏入口与旧中央面板。
+- 会话配置存储：`$DSH_HOME/data/dsh-multi-model-council-fork/sessions.json`，同步读入内存、写入串行并原子替换；关闭开关保留配置。
+- `/council on`、`/council off`：在当前会话开启或关闭多模型。
+
+### 变更
+
+- `agent/pre-step` 只对已开启多模型的会话运行；`systemPrompt` 说明按会话动态注入或撤除。
+- `/council/state`、`/council/update`、`/council/ask` 与 `/council` 命令全部改为会话级；插件级配置只作为新启用会话的初始模板。
+- 移除 `auto` 配置项：自动协同跟随会话的多模型开关。
+- 修复原面板保存 `memberTools`、`memberSystemMode` 等高级设置不生效的问题。
+
+---
+
 ## [1.5.1] — 2026-12-10
 
 ### 变更
